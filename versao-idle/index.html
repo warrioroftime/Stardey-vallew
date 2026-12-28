@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vale Manso: fazenda idle</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Nunito:wght@600..800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="jogo">
+  <section id="palco">
+    <canvas id="tela" aria-label="Sua fazenda. Clique nos canteiros para ajudar a equipe."></canvas>
+    <div id="flutua" aria-hidden="true"></div>
+    <header id="topo"></header>
+    <nav id="cenas" aria-label="Lugares"></nav>
+    <div id="luta"></div>
+    <div id="fala"></div>
+    <div id="avisos" aria-live="polite"></div>
+    <footer id="base"></footer>
+  </section>
+  <aside id="painel"><nav id="abas"></nav><div id="conteudo"></div></aside>
+</main>
+<dialog id="janela"></dialog>
+<script src="js/dados.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/pixel.js"></script>
+<script src="js/folha.js"></script>
+<script src="js/figuras.js"></script>
+<script src="js/mapas.js"></script>
+<script src="js/cena.js"></script>
+<script src="js/tela.js"></script>
+</body>
+</html>
